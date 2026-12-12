@@ -1,4 +1,4 @@
-FROM python:3.14-alpine@sha256:eb2c62658b8d51bff0acc408504b76521d02030de56a8a3c1e830083e89b89d2
+FROM python:3.14-alpine@sha256:fc403c2c50f4565c87acd31ec1c134cd3bbd7819a35f3018307515d7ed1f6c86
 
 COPY dist/*.whl /tmp/
 RUN pip install --no-cache-dir /tmp/*.whl
